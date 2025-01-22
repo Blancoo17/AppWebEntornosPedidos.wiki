@@ -1,6 +1,6 @@
-# Bienvenidos a la Wiki de AppWebEntornosPedidos.# 
+# Bienvenidos a la Wiki de AppWebEntornosPedidos.
 
-Aquí os dejo las especificaciones de la API desarrolladas para esta aplicación:
+## Aquí os dejo las especificaciones de la API desarrolladas para esta aplicación:
 
 Por defecto, al lanzarla, se podrá acceder a ella en la dirección "http://localhost:8080", y las instrucciones de la API estarán disponibles en esa misma dirección, añadiendo lo siguiente a la ruta:
 
