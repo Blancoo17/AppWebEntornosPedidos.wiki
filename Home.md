@@ -11,6 +11,8 @@ Por defecto, al lanzarla, se podrá acceder a ella en la dirección "http://loca
 /api/pedidos           (método GET) -> Devuelve la lista de todos los pedidos de la BBDD
 
 
+***
+
 
 /api/clientes/3        (método GET) -> Devuelve el cliente cuyo id es 3
 
